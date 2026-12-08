@@ -6,6 +6,7 @@ path_append "$HOME/Library/Mobile Documents/iCloud~md~obsidian/Documents/DeepSpa
 path_prepend "$HOME/.codeium/windsurf/bin"
 path_append "$HOME/.local/bin/nvim-macos-arm64/bin"
 path_prepend "$HOME/.cargo/bin"
+path_prepend "$HOME/.local/bin"
 
 if command_exists npm; then
   npm_prefix="$(npm config get prefix 2>/dev/null)"
